@@ -8,9 +8,9 @@ import streamlit as st
 
 @dataclass(frozen=True)
 class ParsedLookup:
-    original: str  # preserved for output (keeps leading zeros)
-    digits: str  # digits extracted from original (for debugging/display)
-    base: str  # normalized key used for matching
+    original: str 
+    digits: str  
+    base: str  
 
 
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
