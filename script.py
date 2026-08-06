@@ -4,8 +4,6 @@ import re
 # ----------------------------
 # 1. INPUT DATA
 # ----------------------------
-
-# Your lookup numbers
 lookup_numbers = [
 "107910609",
 "107923901",
