@@ -90,13 +90,10 @@ for original in lookup_numbers:
     total_count2 += count2
     
     if counts2:
-        # Both sheets available: format as number-count1-count2
         output_lines.append(f"{original[:-1]}-{count1}-{count2}")
     else:
-        # Only one sheet: format as number-count1
         output_lines.append(f"{original[:-1]}-{count1}")
 
-# Add totals
 if counts2:
     output_lines.append(f"\nTOTAL-{total_count1}-{total_count2}")
 else:
